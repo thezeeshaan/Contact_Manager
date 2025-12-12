@@ -17,6 +17,12 @@ Tech Stack:
 - Libraries: (List any extra libraries you used, e.g. UI kits, form libraries, etc.)
 - API/Data: Data is mocked/hardcoded in the UI (no backend).
 
+<!-- Tech Stack:
+- Framework: React (bootstrapped with Create React App)
+- Libraries: (List any extra libraries you used, e.g. UI kits, form libraries, etc.)
+- API/Data: Data is mocked/hardcoded in the UI (no backend). -->
+
+
 ## Setup & Running Locally
 1. Clone the repository:
    ```bash
